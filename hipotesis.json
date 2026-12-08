@@ -1,0 +1,41 @@
+{
+  "waktu": "2026-12-08T16:43:58",
+  "sidik": "e3d11008b53a",
+  "hipotesis": {
+    "W1-V2": {
+      "prediksi": "lebih cepat",
+      "speedup_4_worker": 5,
+      "alasan": "Gak tau gak mau tau dan gak perlu tau"
+    },
+    "W1-V3": {
+      "prediksi": "sama",
+      "speedup_4_worker": 3,
+      "alasan": "Gak tau gak mau tau dan gak perlu tau"
+    },
+    "W1-V4": {
+      "prediksi": "lebih lambat",
+      "speedup_4_worker": 3.5,
+      "alasan": "Gak  gak mau tau dan gak perlu tau"
+    },
+    "W2-V2": {
+      "prediksi": "lebih cepat",
+      "speedup_4_worker": 1.5,
+      "alasan": "Gak tau gak mau tau dan gak perlu tau"
+    },
+    "W2-V3": {
+      "prediksi": "sama",
+      "speedup_4_worker": 2,
+      "alasan": "Gak tau gak mau tau dan gak perlu tau"
+    },
+    "W2-V4a": {
+      "prediksi": "lebih lambat",
+      "speedup_4_worker": 2.9,
+      "alasan": "Gak tau gak mau tau dan gak perlu tau"
+    },
+    "W2-V4b": {
+      "prediksi": "lebih cepat",
+      "speedup_4_worker": 3,
+      "alasan": "Gak tau gak mau tau dan gak perlu tau"
+    }
+  }
+}
